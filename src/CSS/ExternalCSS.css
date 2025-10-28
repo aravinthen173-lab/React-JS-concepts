@@ -1,0 +1,10 @@
+.heading{
+    color: red;
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.para{
+    font-size: 18px;
+    font-weight: bold;
+}
